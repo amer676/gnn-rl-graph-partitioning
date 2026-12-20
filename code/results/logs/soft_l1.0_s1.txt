@@ -1,0 +1,11 @@
+[soft_l1.0 s1] upd 15 train_cut 0.4171 val_cut 0.2335 val_imb 0.160 (29s)
+[soft_l1.0 s1] upd 30 train_cut 0.2096 val_cut 0.2256 val_imb 0.072 (48s)
+[soft_l1.0 s1] upd 45 train_cut 0.2287 val_cut 0.2275 val_imb 0.049 (67s)
+[soft_l1.0 s1] upd 60 train_cut 0.1958 val_cut 0.2118 val_imb 0.080 (88s)
+[soft_l1.0 s1] upd 75 train_cut 0.1913 val_cut 0.2078 val_imb 0.051 (107s)
+[soft_l1.0 s1] upd 90 train_cut 0.1944 val_cut 0.1930 val_imb 0.067 (124s)
+[soft_l1.0 s1] upd 105 train_cut 0.1731 val_cut 0.1732 val_imb 0.071 (143s)
+[soft_l1.0 s1] upd 120 train_cut 0.1499 val_cut 0.1676 val_imb 0.071 (160s)
+[soft_l1.0 s1] upd 135 train_cut 0.1716 val_cut 0.1739 val_imb 0.057 (175s)
+[soft_l1.0 s1] upd 150 train_cut 0.1572 val_cut 0.1608 val_imb 0.075 (196s)
+done soft_l1.0 seed 1 in 196s

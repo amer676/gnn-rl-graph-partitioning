@@ -1,0 +1,11 @@
+[gnn_ppo s1] upd 15 train_cut 0.2489 val_cut 0.2527 val_imb 0.017 (25s)
+[gnn_ppo s1] upd 30 train_cut 0.2283 val_cut 0.2527 val_imb 0.017 (42s)
+[gnn_ppo s1] upd 45 train_cut 0.2470 val_cut 0.2527 val_imb 0.017 (59s)
+[gnn_ppo s1] upd 60 train_cut 0.2402 val_cut 0.2527 val_imb 0.017 (77s)
+[gnn_ppo s1] upd 75 train_cut 0.2346 val_cut 0.2527 val_imb 0.017 (95s)
+[gnn_ppo s1] upd 90 train_cut 0.2561 val_cut 0.2527 val_imb 0.017 (110s)
+[gnn_ppo s1] upd 105 train_cut 0.2476 val_cut 0.2527 val_imb 0.017 (127s)
+[gnn_ppo s1] upd 120 train_cut 0.2206 val_cut 0.2527 val_imb 0.017 (141s)
+[gnn_ppo s1] upd 135 train_cut 0.2437 val_cut 0.2527 val_imb 0.017 (153s)
+[gnn_ppo s1] upd 150 train_cut 0.2376 val_cut 0.2523 val_imb 0.017 (170s)
+done gnn_ppo seed 1 in 170s

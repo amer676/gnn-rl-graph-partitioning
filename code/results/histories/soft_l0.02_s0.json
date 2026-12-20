@@ -1,0 +1,84 @@
+{
+ "variant": "soft_l0.02",
+ "seed": 0,
+ "train_seconds": 219.90767431259155,
+ "history": [
+  {
+   "update": 15,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 34.071367263793945
+  },
+  {
+   "update": 30,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 52.45821762084961
+  },
+  {
+   "update": 45,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 72.74870610237122
+  },
+  {
+   "update": 60,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 89.03610682487488
+  },
+  {
+   "update": 75,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 110.94593977928162
+  },
+  {
+   "update": 90,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 131.4888277053833
+  },
+  {
+   "update": 105,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 159.16955041885376
+  },
+  {
+   "update": 120,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 184.21372199058533
+  },
+  {
+   "update": 135,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 202.2616617679596
+  },
+  {
+   "update": 150,
+   "train_cut_ratio": 0.0,
+   "val_cut_ratio": 0.0,
+   "val_imbalance": 1.0,
+   "time": 219.9069628715515
+  }
+ ],
+ "torch": "2.14.1+cu132",
+ "python": "3.12.16",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "system": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+ "threads": 1,
+ "n_params": 54979
+}

@@ -1,0 +1,11 @@
+[abl_gnn_1layer s4] upd 15 train_cut 0.2509 val_cut 0.2527 val_imb 0.017 (17s)
+[abl_gnn_1layer s4] upd 30 train_cut 0.2291 val_cut 0.2527 val_imb 0.017 (29s)
+[abl_gnn_1layer s4] upd 45 train_cut 0.2470 val_cut 0.2527 val_imb 0.017 (42s)
+[abl_gnn_1layer s4] upd 60 train_cut 0.2651 val_cut 0.2527 val_imb 0.017 (51s)
+[abl_gnn_1layer s4] upd 75 train_cut 0.2456 val_cut 0.2527 val_imb 0.017 (62s)
+[abl_gnn_1layer s4] upd 90 train_cut 0.2421 val_cut 0.2527 val_imb 0.017 (71s)
+[abl_gnn_1layer s4] upd 105 train_cut 0.2425 val_cut 0.2527 val_imb 0.017 (79s)
+[abl_gnn_1layer s4] upd 120 train_cut 0.2176 val_cut 0.2527 val_imb 0.017 (89s)
+[abl_gnn_1layer s4] upd 135 train_cut 0.2749 val_cut 0.2527 val_imb 0.017 (99s)
+[abl_gnn_1layer s4] upd 150 train_cut 0.2328 val_cut 0.2527 val_imb 0.017 (109s)
+done abl_gnn_1layer seed 4 in 109s

@@ -1,0 +1,11 @@
+[soft_l0.1 s0] upd 15 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (35s)
+[soft_l0.1 s0] upd 30 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (54s)
+[soft_l0.1 s0] upd 45 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (74s)
+[soft_l0.1 s0] upd 60 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (88s)
+[soft_l0.1 s0] upd 75 train_cut 0.0007 val_cut 0.0000 val_imb 1.000 (106s)
+[soft_l0.1 s0] upd 90 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (124s)
+[soft_l0.1 s0] upd 105 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (146s)
+[soft_l0.1 s0] upd 120 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (169s)
+[soft_l0.1 s0] upd 135 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (187s)
+[soft_l0.1 s0] upd 150 train_cut 0.0000 val_cut 0.0000 val_imb 1.000 (206s)
+done soft_l0.1 seed 0 in 206s

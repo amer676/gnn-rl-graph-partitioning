@@ -1,0 +1,11 @@
+[abl_random_order s4] upd 15 train_cut 0.4761 val_cut 0.5139 val_imb 0.017 (28s)
+[abl_random_order s4] upd 30 train_cut 0.4423 val_cut 0.4366 val_imb 0.017 (52s)
+[abl_random_order s4] upd 45 train_cut 0.3455 val_cut 0.2802 val_imb 0.017 (72s)
+[abl_random_order s4] upd 60 train_cut 0.3819 val_cut 0.4063 val_imb 0.017 (91s)
+[abl_random_order s4] upd 75 train_cut 0.4484 val_cut 0.4419 val_imb 0.017 (111s)
+[abl_random_order s4] upd 90 train_cut 0.2776 val_cut 0.2486 val_imb 0.017 (125s)
+[abl_random_order s4] upd 105 train_cut 0.2069 val_cut 0.2081 val_imb 0.017 (142s)
+[abl_random_order s4] upd 120 train_cut 0.1975 val_cut 0.2027 val_imb 0.017 (160s)
+[abl_random_order s4] upd 135 train_cut 0.2159 val_cut 0.1945 val_imb 0.017 (178s)
+[abl_random_order s4] upd 150 train_cut 0.1835 val_cut 0.1922 val_imb 0.017 (194s)
+done abl_random_order seed 4 in 194s

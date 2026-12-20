@@ -1,0 +1,49 @@
+# Main experiment configuration (k = 2, strict balance).
+out: results
+k: 2            # number of partitions
+eps: 0.0        # allowed imbalance for the hard constraint: cap = ceil((1+eps) n / k)
+
+data:
+  train_n: [20, 50]   # training graphs: n sampled uniformly in this range
+  n_val: 100
+  n_test: 200         # in-distribution test graphs
+  n_test_large: 100   # n=100 test graphs (n=200 set uses half this count)
+
+model:
+  hidden: 64
+  layers: 3
+
+ppo:
+  updates: 150
+  batch_graphs: 32    # episodes (graphs) per update; all share one n
+  epochs: 4
+  minibatch: 512
+  lr: 0.0003
+  gamma: 1.0
+  gae_lambda: 0.95
+  clip: 0.2
+  vf_coef: 0.5
+  ent_coef: 0.01
+  max_grad_norm: 0.5
+  eval_every: 15
+
+gap:
+  steps: 1000
+  batch: 32
+  lr: 0.001
+  beta: 1.0
+  eval_every: 100
+
+seeds: [0, 1, 2, 3, 4]
+sweep_seeds: [0, 1, 2]
+
+# Learned variants. 'policy': gnn | mlp.
+variants:
+  gnn_ppo:          {policy: gnn}                     # proposed method
+  mlp_ppo:          {policy: mlp}                     # RL without GNN encoder
+  abl_gnn_1layer:   {policy: gnn, layers: 1}          # ablation: receptive field
+  abl_random_order: {policy: gnn, order: random}      # ablation: node ordering
+  abl_no_nbr_feats: {policy: gnn, nbr_feats: false}   # ablation: hand-crafted neighbour features
+
+# Multi-objective sensitivity analysis: no hard cap, imbalance penalised in the reward.
+sweep_lambdas: [0.02, 0.1, 0.3, 1.0]

@@ -1,0 +1,84 @@
+{
+ "variant": "mlp_ppo",
+ "seed": 2,
+ "train_seconds": 25.829351902008057,
+ "history": [
+  {
+   "update": 15,
+   "train_cut_ratio": 0.32794177532196045,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 10.337868452072144
+  },
+  {
+   "update": 30,
+   "train_cut_ratio": 0.25323811173439026,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 12.218935251235962
+  },
+  {
+   "update": 45,
+   "train_cut_ratio": 0.25658416748046875,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 13.896234273910522
+  },
+  {
+   "update": 60,
+   "train_cut_ratio": 0.2528233826160431,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 15.594419240951538
+  },
+  {
+   "update": 75,
+   "train_cut_ratio": 0.24113817512989044,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 17.256290674209595
+  },
+  {
+   "update": 90,
+   "train_cut_ratio": 0.2408699095249176,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 18.94627356529236
+  },
+  {
+   "update": 105,
+   "train_cut_ratio": 0.23699304461479187,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 20.598430156707764
+  },
+  {
+   "update": 120,
+   "train_cut_ratio": 0.2550888657569885,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 22.312150716781616
+  },
+  {
+   "update": 135,
+   "train_cut_ratio": 0.2712400257587433,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 23.83777618408203
+  },
+  {
+   "update": 150,
+   "train_cut_ratio": 0.24436327815055847,
+   "val_cut_ratio": 0.25274227152712136,
+   "val_imbalance": 0.016747692334829003,
+   "time": 25.828718185424805
+  }
+ ],
+ "torch": "2.14.1+cu132",
+ "python": "3.12.16",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "system": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+ "threads": 1,
+ "n_params": 9923
+}

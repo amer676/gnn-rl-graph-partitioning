@@ -1,0 +1,11 @@
+[abl_no_nbr_feats s1] upd 15 train_cut 0.2420 val_cut 0.2527 val_imb 0.017 (29s)
+[abl_no_nbr_feats s1] upd 30 train_cut 0.2283 val_cut 0.2527 val_imb 0.017 (50s)
+[abl_no_nbr_feats s1] upd 45 train_cut 0.2470 val_cut 0.2527 val_imb 0.017 (71s)
+[abl_no_nbr_feats s1] upd 60 train_cut 0.2387 val_cut 0.2527 val_imb 0.017 (94s)
+[abl_no_nbr_feats s1] upd 75 train_cut 0.2346 val_cut 0.2527 val_imb 0.017 (114s)
+[abl_no_nbr_feats s1] upd 90 train_cut 0.2540 val_cut 0.2253 val_imb 0.017 (130s)
+[abl_no_nbr_feats s1] upd 105 train_cut 0.2255 val_cut 0.2033 val_imb 0.017 (147s)
+[abl_no_nbr_feats s1] upd 120 train_cut 0.1838 val_cut 0.2065 val_imb 0.017 (163s)
+[abl_no_nbr_feats s1] upd 135 train_cut 0.1660 val_cut 0.1832 val_imb 0.017 (175s)
+[abl_no_nbr_feats s1] upd 150 train_cut 0.1529 val_cut 0.1707 val_imb 0.017 (192s)
+done abl_no_nbr_feats seed 1 in 192s

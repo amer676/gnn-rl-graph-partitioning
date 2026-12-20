@@ -1,0 +1,11 @@
+[mlp_ppo s4] upd 15 train_cut 0.2852 val_cut 0.2527 val_imb 0.017 (9s)
+[mlp_ppo s4] upd 30 train_cut 0.2296 val_cut 0.2527 val_imb 0.017 (11s)
+[mlp_ppo s4] upd 45 train_cut 0.2506 val_cut 0.2527 val_imb 0.017 (13s)
+[mlp_ppo s4] upd 60 train_cut 0.2665 val_cut 0.2527 val_imb 0.017 (14s)
+[mlp_ppo s4] upd 75 train_cut 0.2492 val_cut 0.2527 val_imb 0.017 (16s)
+[mlp_ppo s4] upd 90 train_cut 0.2421 val_cut 0.2527 val_imb 0.017 (18s)
+[mlp_ppo s4] upd 105 train_cut 0.2456 val_cut 0.2527 val_imb 0.017 (19s)
+[mlp_ppo s4] upd 120 train_cut 0.2176 val_cut 0.2527 val_imb 0.017 (21s)
+[mlp_ppo s4] upd 135 train_cut 0.2749 val_cut 0.2527 val_imb 0.017 (23s)
+[mlp_ppo s4] upd 150 train_cut 0.2302 val_cut 0.2527 val_imb 0.017 (25s)
+done mlp_ppo seed 4 in 25s

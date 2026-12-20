@@ -1,0 +1,11 @@
+[gap seed 0] step 100 loss 0.4065 val_cut 0.3396
+[gap seed 0] step 200 loss 0.3728 val_cut 0.3054
+[gap seed 0] step 300 loss 0.3843 val_cut 0.3069
+[gap seed 0] step 400 loss 0.4115 val_cut 0.2973
+[gap seed 0] step 500 loss 0.3713 val_cut 0.3170
+[gap seed 0] step 600 loss 0.3643 val_cut 0.3144
+[gap seed 0] step 700 loss 0.3829 val_cut 0.3085
+[gap seed 0] step 800 loss 0.3620 val_cut 0.2951
+[gap seed 0] step 900 loss 0.3229 val_cut 0.3090
+[gap seed 0] step 1000 loss 0.3499 val_cut 0.3188
+done gap seed 0 in 36s

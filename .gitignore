@@ -1,0 +1,11 @@
+.remember/
+.DS_Store
+__pycache__/
+*.pyc
+code/.venv/
+code/results_smoke/
+code/setup_and_smoke.sh
+*.tmp
+~$*
+code/data/graph_sets.pkl
+code/data/graph_sets_results_smoke.pkl

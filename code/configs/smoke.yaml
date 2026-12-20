@@ -1,0 +1,19 @@
+# Tiny configuration that exercises the whole pipeline in ~2-3 minutes.
+# Writes to results_smoke/ so it never mixes with real results.
+out: results_smoke
+k: 2
+eps: 0.0
+data: {train_n: [20, 30], n_val: 12, n_test: 16, n_test_large: 8}
+model: {hidden: 32, layers: 2}
+ppo: {updates: 4, batch_graphs: 8, epochs: 2, minibatch: 128, lr: 0.0003, gamma: 1.0,
+      gae_lambda: 0.95, clip: 0.2, vf_coef: 0.5, ent_coef: 0.01, max_grad_norm: 0.5, eval_every: 2}
+gap: {steps: 20, batch: 8, lr: 0.001, beta: 1.0, eval_every: 10}
+seeds: [0, 1]
+sweep_seeds: [0]
+variants:
+  gnn_ppo:          {policy: gnn}
+  mlp_ppo:          {policy: mlp}
+  abl_gnn_1layer:   {policy: gnn, layers: 1}
+  abl_random_order: {policy: gnn, order: random}
+  abl_no_nbr_feats: {policy: gnn, nbr_feats: false}
+sweep_lambdas: [0.1, 1.0]

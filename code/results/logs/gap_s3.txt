@@ -1,0 +1,11 @@
+[gap seed 3] step 100 loss 0.4430 val_cut 0.3305
+[gap seed 3] step 200 loss 0.3553 val_cut 0.2989
+[gap seed 3] step 300 loss 0.4023 val_cut 0.2942
+[gap seed 3] step 400 loss 0.3382 val_cut 0.2928
+[gap seed 3] step 500 loss 0.3298 val_cut 0.3007
+[gap seed 3] step 600 loss 0.3431 val_cut 0.3023
+[gap seed 3] step 700 loss 0.3408 val_cut 0.3129
+[gap seed 3] step 800 loss 0.4093 val_cut 0.3034
+[gap seed 3] step 900 loss 0.3588 val_cut 0.3207
+[gap seed 3] step 1000 loss 0.3487 val_cut 0.3186
+done gap seed 3 in 43s
